@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>dialog_personel_ekle</class>
+ <widget class="QDialog" name="dialog_personel_ekle">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Yeni Personel Ekle</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #FCE8EF;
+}</string>
+  </property>
+  <widget class="QLabel" name="lbl_personel_ad_soyad">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>85</y>
+     <width>440</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #713B55;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Ad Soyad</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txt_personel_ad_soyad">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>110</y>
+     <width>440</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    background-color: #FFF9FC;
+    color: #713B55;
+    border: 1px solid #E8B7CD;
+    border-radius: 8px;
+    padding-left: 10px;
+    font-size: 12px;
+}
+QLineEdit:focus {
+    border: 2px solid #DFA2BF;
+}</string>
+   </property>
+   <property name="placeholderText">
+    <string>Personelin adını ve soyadını giriniz</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_personel_baslik">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>25</y>
+     <width>350</width>
+     <height>35</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #A64D79;
+    font-size: 19px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Yeni Personel Kaydı</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_personel_uzmanlik">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>170</y>
+     <width>440</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #713B55;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Uzmanlık Alanı</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txt_personel_uzmanlik">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>200</y>
+     <width>440</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    background-color: #FFF9FC;
+    color: #713B55;
+    border: 1px solid #E8B7CD;
+    border-radius: 8px;
+    padding-left: 10px;
+    font-size: 12px;
+}
+QLineEdit:focus {
+    border: 2px solid #DFA2BF;
+}</string>
+   </property>
+   <property name="placeholderText">
+    <string>Personelin uzmanlık alanını giriniz</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_personel_kaydet">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>340</y>
+     <width>140</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #e8b4cc;
+    color: #8e3a68;
+    border: 1px solid #e0a3bf;
+    border-radius: 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #dca0bb;
+}</string>
+   </property>
+   <property name="text">
+    <string>Kaydet</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_personel_iptal">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>340</y>
+     <width>140</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #F3D0DF;
+    color: #713B55;
+    border: 1px solid #E8B7CD;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #E8B7CD;
+}</string>
+   </property>
+   <property name="text">
+    <string>İptal</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

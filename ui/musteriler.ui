@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>page_musteriler</class>
+ <widget class="QWidget" name="page_musteriler">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>955</width>
+    <height>670</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+    background-color: #FCE8EF;
+}</string>
+  </property>
+  <widget class="QLabel" name="lbl_musteriler_baslik">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>30</y>
+     <width>300</width>
+     <height>45</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #A64D79;
+    font-size: 22px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Müşteriler</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txt_musteri_ara">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>100</y>
+     <width>620</width>
+     <height>45</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    background-color: #FFF9FC;
+    color: #713B55;
+    border: 1px solid #E8B7CD;
+    border-radius: 10px;
+    padding-left: 12px;
+    font-size: 12px;
+}
+QLineEdit:focus {
+    border: 2px solid #DFA2BF;
+}</string>
+   </property>
+   <property name="placeholderText">
+    <string>Müşteri adı veya telefon ara...</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_yeni_musteri">
+   <property name="geometry">
+    <rect>
+     <x>680</x>
+     <y>100</y>
+     <width>220</width>
+     <height>45</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #E8B7CD;
+    color: #713B55;
+    border: none;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #DFA2BF;
+}</string>
+   </property>
+   <property name="text">
+    <string>+ Yeni Müşteri</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_musteri_listesi">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>175</y>
+     <width>300</width>
+     <height>35</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #A64D79;
+    font-size: 17px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Müşteri Listesi</string>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="table_musteriler">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>220</y>
+     <width>870</width>
+     <height>441</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QTableWidget {
+    background-color: #FFF9FC;
+    alternate-background-color: #FCEEF3;
+    color: #713B55;
+    gridline-color: #E8C3D2;
+    border: 1px solid #E8B7CD;
+    border-radius: 8px;
+    selection-background-color: #E8B7CD;
+    selection-color: #713B55;
+}
+
+QHeaderView::section {
+    background-color: #E8B7CD;
+    color: #713B55;
+    padding: 8px;
+    border: none;
+    font-size: 11px;
+    font-weight: bold;
+}</string>
+   </property>
+   <property name="alternatingRowColors">
+    <bool>true</bool>
+   </property>
+   <property name="rowCount">
+    <number>8</number>
+   </property>
+   <property name="columnCount">
+    <number>4</number>
+   </property>
+   <attribute name="horizontalHeaderDefaultSectionSize">
+    <number>217</number>
+   </attribute>
+   <attribute name="horizontalHeaderStretchLastSection">
+    <bool>false</bool>
+   </attribute>
+   <attribute name="verticalHeaderVisible">
+    <bool>false</bool>
+   </attribute>
+   <row/>
+   <row/>
+   <row/>
+   <row/>
+   <row/>
+   <row/>
+   <row/>
+   <row/>
+   <column>
+    <property name="text">
+     <string>Müşteri Ad Soyad</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Telefon Numarası</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Son Alınan Hizmet</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Son Randevu Tarihi</string>
+    </property>
+   </column>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>dialog_randevu_detay</class>
+ <widget class="QDialog" name="dialog_randevu_detay">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>670</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Randevu Bilgileri</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog { background-color: #fbe8f0; }
+QLabel { color: #8e3a68; font-weight: bold; font-size: 10pt; }
+QComboBox, QDateEdit, QTimeEdit {
+    background-color: #fff8fb;
+    border: 1px solid #e8b4cc;
+    border-radius: 10px;
+    padding-left: 12px;
+    color: #8e3a68;
+}
+QPushButton {
+    background-color: #e8b4cc;
+    color: #8e3a68;
+    border: 1px solid #e0a3bf;
+    border-radius: 10px;
+    font-weight: bold;
+}
+QPushButton:hover { background-color: #dca0bb; }</string>
+  </property>
+  <widget class="QLabel" name="lbl_randevu_baslik">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>25</y>
+     <width>350</width>
+     <height>35</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #A64D79;
+    font-size: 19px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Randevu Bilgileri</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_randevu_musteri">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>85</y>
+     <width>440</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #713B55;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Müşteri adı soyadı&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_randevu_hizmet">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>165</y>
+     <width>440</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #713B55;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Hizmet</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_randevu_personel">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>245</y>
+     <width>440</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #713B55;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Personel&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_randevu_tarih">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>325</y>
+     <width>440</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #713B55;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Randevu Tarihi</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_randevu_saat">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>405</y>
+     <width>440</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #713B55;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Randevu Saati</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_randevu_durum">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>485</y>
+     <width>440</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #713B55;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+}</string>
+   </property>
+   <property name="text">
+    <string>Randevu Durumu</string>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="cmb_randevu_musteri">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>110</y>
+     <width>440</width>
+     <height>40</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="cmb_randevu_hizmet">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>190</y>
+     <width>440</width>
+     <height>40</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="cmb_randevu_personel">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>270</y>
+     <width>440</width>
+     <height>40</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QDateEdit" name="date_randevu_tarih">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>350</y>
+     <width>440</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="displayFormat">
+    <string>dd.MM.yyyy</string>
+   </property>
+   <property name="calendarPopup">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QTimeEdit" name="time_randevu_saat">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>430</y>
+     <width>440</width>
+     <height>40</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="cmb_randevu_durum">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>510</y>
+     <width>440</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <item>
+    <property name="text">
+     <string>Bekliyor</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Süresi Geçti</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Tamamlandı</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>İptal Edildi</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QPushButton" name="btn_randevu_sil">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>590</y>
+     <width>120</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #f2cfe0;
+    color: #8e3a68;
+    border: 1px solid #e8b4cc;
+    border-radius: 10px;
+    font-weight: bold;
+}</string>
+   </property>
+   <property name="text">
+    <string>Sil</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_randevu_guncelle">
+   <property name="geometry">
+    <rect>
+     <x>350</x>
+     <y>590</y>
+     <width>120</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>Güncelle</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

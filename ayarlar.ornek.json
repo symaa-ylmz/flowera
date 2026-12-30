@@ -1,0 +1,4 @@
+{
+    "mongo_adresi": "mongodb://localhost:27017",
+    "veritabani_adi": "flowera_proje"
+}
